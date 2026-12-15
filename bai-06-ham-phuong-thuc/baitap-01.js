@@ -1,6 +1,6 @@
 // 1. Arrow function sử dụng destructuring và giá trị mặc định cho durationMs
 const formatResult = ({ name, status, durationMs = 0 }) => {
-  return `${status} | ${name} | ${durationMs} ms`;
+  return `${status} | ${name} | ${durationMs} ms`;git push -u origin main
 };
 
 // 2. Hàm nhận danh sách và callback formatter để duyệt và in từng phần tử
